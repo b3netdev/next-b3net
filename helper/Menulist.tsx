@@ -346,7 +346,7 @@ export const serviceMegaMenuColumns: ServiceMegaMenuColumn[] = [
                     { label: "SEO", slug: "seo-services" },
                     {
                         label: "AEO/GEO",
-                        to: "https://aisearch.b3net.com/?_gl=1*1fry6et*_gcl_au*MTg5MzUyODU0OC4xNzkwNTkyMDYwLjc2Njk4Njg4MC4xNzk0NDkyMDI2LjE3OTQ0OTIwMjY.",
+                        to: "https://aisearch.b3net.com/",
                         target: "_blank",
                     },
                     { label: "Local Search Marketing", slug: "local-search-marketing-services" },
