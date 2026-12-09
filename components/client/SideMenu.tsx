@@ -91,8 +91,10 @@ export default function SideMenu({
                                 style={{ color: "#3b58a2 ", fontSize: "8px" }}
                             ></i>
 
-                            <Link href={getServicePath(item?.slug)}
+                            <Link href={item?.to ?? getServicePath(item?.slug)}
                                 className="service-sub-menu-link text-black"
+                                target={item?.target}
+                                rel={item?.target === "_blank" ? "noopener noreferrer" : undefined}
                                 onClick={onClose}
                             >
                                 {item.label}

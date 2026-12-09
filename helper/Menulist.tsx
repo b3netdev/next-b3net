@@ -7,6 +7,7 @@ import menuList5 from "../assets/images/menu-list-icon-5.png";
 type ServiceMegaMenuItem = {
     label: string;
     to?: string;
+    target?: "_blank" | "_self";
     state?: Record<string, any>;
     slug?: string
 };
@@ -343,6 +344,11 @@ export const serviceMegaMenuColumns: ServiceMegaMenuColumn[] = [
                 dotSize: 10,
                 items: [
                     { label: "SEO", slug: "seo-services" },
+                    {
+                        label: "AEO/GEO",
+                        to: "https://aisearch.b3net.com/?_gl=1*1fry6et*_gcl_au*MTg5MzUyODU0OC4xNzkwNTkyMDYwLjc2Njk4Njg4MC4xNzk0NDkyMDI2LjE3OTQ0OTIwMjY.",
+                        target: "_blank",
+                    },
                     { label: "Local Search Marketing", slug: "local-search-marketing-services" },
                     { label: "PPC Management", slug: "ppc-management-services" },
                     { label: "Social Media Marketing", slug: "social-media-marketing-services" },
