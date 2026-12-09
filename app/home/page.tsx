@@ -254,7 +254,8 @@ export default async function Home() {
                     src={`${BASE_URL}/wp-content/uploads/2026/07/B3net-Home-Banner.webp`}
                     alt="Background"
                     fill
-                    priority
+                    loading="eager"
+                    fetchPriority="high"
                     sizes="100vw"
                     className="background-image"
                 />
