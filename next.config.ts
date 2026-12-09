@@ -561,6 +561,10 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: "/wp-content/uploads/:path*",
+        destination: "https://backend.b3net.com/wp-content/uploads/:path*",
+      },
+      {
         source:
           "/:city(texas|california|new-york|new-mexico|nevada|tennessee|oklahoma|arizona)/:slug",
         destination: "/location-pages/:city/:slug",
