@@ -293,12 +293,18 @@ export default function Navbar() {
                 >
                     <div className="site_logo">
                         <Link className="site_link" href="/">
-
+                            {/* Original logo:
                             <img
                                 src={`${BASE_URL}/wp-content/uploads/2026/07/B3net-logo.png`}
                                 alt="logo"
                                 className="logo_img"
                                 style={{ filter: !isSticky ? "brightness(0) invert(1)" : "none" }}
+                            />
+                            */}
+                            <img
+                                src={`${BASE_URL}/wp-content/uploads/2026/12/${isSticky ? "B3net-holidays-logo.png" : "B3net-holidays-logo-white.png"}`}
+                                alt="logo"
+                                className="logo_img"
                             />
                         </Link>
                     </div>
