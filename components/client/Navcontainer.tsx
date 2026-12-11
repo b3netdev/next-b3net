@@ -132,9 +132,14 @@ export default function Navbar() {
     };
 
     const closeServiceMenu = () => {
+        if (closeServiceTimer.current) {
+            clearTimeout(closeServiceTimer.current);
+        }
+
         closeServiceTimer.current = setTimeout(() => {
             setHoverService(false);
-        }, 0);
+            closeServiceTimer.current = null;
+        }, 180);
     };
 
     const keepServiceMenuOpen = () => {

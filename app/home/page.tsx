@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import HomeNav from "@/components/client/HomeNav";
 import HomeBannerSlider from "@/components/client/HomeBannerSlider";
+import HomeBannerSliderMobile from "@/components/client/HomeBannerSliderMobile";
 import Services from "@/components/server/Services";
 import AiModel from "@/components/server/AiModel";
 import PortFolio from "@/components/server/PortFolioHome";
@@ -246,37 +247,19 @@ export default async function Home() {
     };
 
     return (
-        <main className="page_content relative">
+        <main className="home-page page_content relative">
             <StructuredData data={homeSchemaData} />
 
             <div className="video-container relative">
-                <HomeBannerSlider>
-                    <div className="overlay-content text-center">
-                        <h1 className="!font-medium !text-md">
-                            Innovate. Adapt. Succeed with <strong className="" >B3NET</strong>
-                        </h1>
+                <div className="d-none d-md-block">
+                   <HomeBannerSlider />
+                </div>
+                <div className="d-block d-md-none">
+                   <HomeBannerSliderMobile />
+                </div>
 
-                        <p style={{ color: "white", fontSize: "1em", }}>
-                            B3NET Empowers Businesses with AI-Driven Digital Marketing, Web
-                            Development, & CRM Optimization.
-                        </p>
-
-                        <div className="space30"></div>
-
-                        <a className="btn" href="https://aisearch.b3net.com/">
-                            <span className="btn_label" data-text="GET YOUR FREE AI SEARCH AUDIT">
-                                GET YOUR FREE AI SEARCH AUDIT
-                            </span>
-                            <span className="btn_icon">
-                                <i className="fa-solid fa-arrow-right"></i>
-                            </span>
-                        </a>
-                        <div className="space30"></div>
-
-                        <div className="lg:whitespace-nowrap" style={{ color: "white", fontSize: "0.9em", }}>Find out how your business appears in ChatGPT, Gemini, and other AI search tools</div>
-                    </div>
-                </HomeBannerSlider>
             </div>
+
 
             {/* RATINGS */}
             <div className="industry-sec sp pb-0 w-full">
